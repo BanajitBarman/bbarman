@@ -211,6 +211,19 @@
         .pub-actions button:hover {
             background: #003d82;
         }
+        .pub-links {
+            font-size: 0.9rem;
+            margin-top: 0.3rem;
+        }
+        .ovl { text-decoration: overline; }
+        .role-badge {
+            background: #0051ba;
+            color: #fff;
+            padding: 0.2rem 0.4rem;
+            border-radius: 2px;
+            font-size: 0.85rem;
+            margin-left: 0.3rem;
+        }
 
         /* ===== ENTRIES ===== */
         .entry-list {
@@ -543,7 +556,29 @@
     <section id="publications">
         <h2>Publications & Analysis</h2>
 
-        <h3>Peer-reviewed Papers</h3>
+        <h3>ALICE Collaboration Papers</h3>
+        <ul class="pub-list">
+            <li class="pub-item">
+                <div class="pub-year">2026 · Submitted to Eur. Phys. J. C</div>
+                <div class="pub-title">
+                    <a href="https://arxiv.org/abs/2612.07558" target="_blank">
+                        Multiplicity-dependent production of π<sup>±</sup>, K<sup>±</sup>, and p(<span class="ovl">p</span>) in pp collisions at √<span class="ovl">s</span> = 13.6 TeV
+                    </a>
+                </div>
+                <div class="pub-authors">ALICE Collaboration <strong class="role-badge">Paper committee</strong></div>
+                <div class="pub-journal">arXiv:2612.07558 [nucl-ex] · CERN-EP-2026-190</div>
+                <div class="pub-links">
+                    <a href="https://arxiv.org/pdf/2612.07558" target="_blank">PDF</a> ·
+                    <a href="https://alice-publications.web.cern.ch/node/13731" target="_blank">ALICE public page &amp; figures</a> ·
+                    <a href="https://inspirehep.net/literature/3238214" target="_blank">INSPIRE</a>
+                </div>
+                <div class="pub-actions">
+                    <button class="copy-cite" data-cite="ALICE Collaboration (2026). Multiplicity-dependent production of π±, K±, and p(p̄) in pp collisions at √s = 13.6 TeV. arXiv:2612.07558 [nucl-ex], submitted to Eur. Phys. J. C.">Copy Citation</button>
+                </div>
+            </li>
+        </ul>
+
+        <h3 style="margin-top: 2rem;">Peer-reviewed Papers</h3>
         <ul class="pub-list">
             <li class="pub-item">
                 <div class="pub-year">2026</div>
@@ -593,11 +628,6 @@
 
         <h3 style="margin-top: 2rem;">ALICE Analyses in Progress</h3>
         <ul class="pub-list">
-            <li class="pub-item">
-                <div class="pub-year">In review</div>
-                <div class="pub-title">Production of π±, K± and p (p̄) in pp collisions at √s = 13.6 TeV</div>
-                <div class="pub-authors">ALICE Collaboration <strong style="background: #0051ba; color: #fff; padding: 0.2rem 0.4rem; border-radius: 2px;">Paper committee</strong></div>
-            </li>
             <li class="pub-item">
                 <div class="pub-year">Ongoing</div>
                 <div class="pub-title">Production and nuclear modification factor of light-flavoured particles in OO collisions at √s_NN = 5.36 TeV</div>
@@ -771,6 +801,7 @@
     </div>
     <select class="cite-select" id="citeSelect">
         <option value="profile">Banajit Barman — Profile / Thesis</option>
+        <option value="alice1">ALICE Collaboration (2026), arXiv:2612.07558</option>
         <option value="paper1">Sharma, Barman &amp; Bhattacharjee (2026)</option>
         <option value="paper2">Barman, Hussain &amp; Bhattacharjee (2025)</option>
         <option value="paper3">Sarma, Barman &amp; Bhattacharjee (2023)</option>
@@ -814,6 +845,11 @@
             bibtex: '@phdthesis{Barman2026,\n  author = {Barman, Banajit},\n  title = {Studies on light flavored particle production in Run 3 pp collisions using the ALICE TOF detector},\n  school = {Gauhati University},\n  year = {2026}\n}',
             apa: 'Barman, B. (2026). Studies on light flavored particle production in Run 3 pp collisions using the ALICE TPC + TOF detector and MC data. Gauhati University.',
             mla: 'Barman, Banajit. "Studies on Light Flavored Particle Production in Run 3 pp Collisions Using the ALICE TPC + TOF Detector and MC data." Gauhati University, 2026.'
+        },
+        alice1: {
+            bibtex: '@article{ALICE:2026hpl,\n  author = {Ali Hassan Abdallah, Dana and others},\n  collaboration = {ALICE},\n  title = {{Multiplicity-dependent production of $\\pi^{\\pm}$, K$^{\\pm}$, and p($\\rm\\overline{p}$) in pp collisions at $\\sqrt{s} = 13.6$ TeV}},\n  eprint = {2612.07558},\n  archivePrefix = {arXiv},\n  primaryClass = {nucl-ex},\n  reportNumber = {CERN-EP-2026-190},\n  note = {Submitted to Eur. Phys. J. C},\n  year = {2026}\n}',
+            apa: 'ALICE Collaboration. (2026). Multiplicity-dependent production of π±, K±, and p(p̄) in pp collisions at √s = 13.6 TeV (arXiv:2612.07558; CERN-EP-2026-190). arXiv. https://arxiv.org/abs/2612.07558',
+            mla: 'ALICE Collaboration. "Multiplicity-Dependent Production of π±, K±, and p(p̄) in pp Collisions at √s = 13.6 TeV." arXiv, 2026, arXiv:2612.07558.'
         },
         paper1: {
             bibtex: '@article{Sharma2026,\n  author = {Sharma, Tonmoy and Barman, Banajit and Bhattacharjee, Buddhadeb},\n  title = {Production of heavy flavored particles in p+p collisions: A unified model description for ALICE and LHCb Measurements},\n  journal = {Phys. Rev. C},\n  volume = {113},\n  pages = {034918},\n  year = {2026}\n}',
